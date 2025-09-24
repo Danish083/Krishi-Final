@@ -340,8 +340,6 @@ For support, questions, or contributions, please:
 
 This section is reserved for hackathon submissions, including video demonstrations, presentation links, or additional resources. Please add relevant URLs here:
 
-- **Demo Video**: [Link to demo video if available]
-- **Presentation**: [Link to presentation slides if available]
-- **Additional Resources**: [Any other relevant links or documentation]
+- **Demo Video**: 
+https://drive.google.com/file/d/1KOhPNORO4nY0OjPoCgVzs9KtUeik9ytS/view?usp=sharing
 
-*Note: Update this section with actual submission URLs when available.*
